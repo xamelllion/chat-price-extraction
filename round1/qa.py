@@ -181,11 +181,10 @@ def predict(reader, rows, windows, pad):
     return answers
 
 
-def run(name, epochs=2):
+def fit_reader(name, train, epochs=2):
     torch.manual_seed(42)
     np.random.seed(42)
     random.seed(42)
-    train, cal, val, test = read_data()
     model_id = MODELS[name]
     tok = tokenizer_for(model_id)
     windows = encode(train, tok, True)
@@ -238,6 +237,13 @@ def run(name, epochs=2):
                 )
     torch.cuda.synchronize()
     seconds = time.monotonic() - begin
+    return reader, tok, seconds, len(windows)
+
+
+def run(name, epochs=2):
+    train, cal, val, test = read_data()
+    model_id = MODELS[name]
+    reader, tok, seconds, num_windows = fit_reader(name, train, epochs)
     directory = Path("round1/checkpoints") / name
     directory.mkdir(parents=True, exist_ok=True)
     torch.save(reader.state_dict(), directory / "reader.pt")
@@ -254,7 +260,7 @@ def run(name, epochs=2):
             "backbone": model_id,
             "epochs": epochs,
             "train_chats": len(train),
-            "train_windows": len(windows),
+            "train_windows": num_windows,
             "calibration_chats": len(cal),
         },
     )

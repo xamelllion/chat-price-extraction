@@ -17,8 +17,8 @@ def by_id(path):
     return lookup
 
 
-def verify(name, split, source):
-    path = OUT / f"{name}_{split}.csv"
+def verify(name, split, source, directory=OUT):
+    path = directory / f"{name}_{split}.csv"
     pred = by_id(path)
     assert source.keys() == pred.keys(), f"Different chat IDs in {path}"
     for i, row in pred.items():

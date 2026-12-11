@@ -58,14 +58,13 @@ def decide(scored, threshold):
     return [s if score >= threshold else "NONE" for s, score in scored]
 
 
-def finish(name, splits, scores, seconds, metadata):
+def finish(name, splits, scores, seconds, metadata, out=Path("round1/results")):
     calib, val, test = splits
     cal, valid, blind = scores
     thresholds = np.unique(
         np.quantile([p for s, p in cal if s != "NONE"], np.linspace(0, 1, 401))
     )
     threshold = max(thresholds, key=lambda x: metrics(calib, decide(cal, x))["macro"])
-    out = Path("round1/results")
     out.mkdir(parents=True, exist_ok=True)
     for label, rows, scored in (("val", val, valid), ("test", test, blind)):
         preds = decide(scored, threshold)
