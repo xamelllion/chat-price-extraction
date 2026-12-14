@@ -1,0 +1,287 @@
+{
+  "cal_oof": {
+    "rows": 2387,
+    "uncertain": 65,
+    "gated_changes": 7,
+    "reasons": {
+      "range": 101,
+      "multiple": 540,
+      "delivery": 93,
+      "discount": 70,
+      "exchange": 69
+    },
+    "rule_changes": {
+      "fee": 0,
+      "upper_bound": 0,
+      "higher_offer": 0
+    },
+    "comparisons": {
+      "clean-qa": {
+        "delta": 0.005913148945074664,
+        "CI95": [
+          -0.011790523344005873,
+          0.024740362902822728
+        ],
+        "changed": 68,
+        "fixed": 36,
+        "lost": 25
+      },
+      "normalized-clean": {
+        "delta": -0.00019982125072259826,
+        "CI95": [
+          -0.014142572444924015,
+          0.013696730594655239
+        ],
+        "changed": 53,
+        "fixed": 17,
+        "lost": 24
+      },
+      "rules-normalized": {
+        "delta": 0.0,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "changed": 0,
+        "fixed": 0,
+        "lost": 0
+      },
+      "vote-normalized": {
+        "delta": 0.003450581740827907,
+        "CI95": [
+          -0.0029046906083704306,
+          0.009937985066796084
+        ],
+        "changed": 18,
+        "fixed": 10,
+        "lost": 4
+      },
+      "gated-normalized": {
+        "delta": 0.0024558062823444304,
+        "CI95": [
+          -0.00012539244555569983,
+          0.005888795050024769
+        ],
+        "changed": 7,
+        "fixed": 4,
+        "lost": 0
+      },
+      "gated-vote": {
+        "delta": -0.0009947754584834767,
+        "CI95": [
+          -0.006729532537090804,
+          0.00479684317963552
+        ],
+        "changed": 11,
+        "fixed": 4,
+        "lost": 6
+      },
+      "full-gated": {
+        "delta": 0.0,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "changed": 0,
+        "fixed": 0,
+        "lost": 0
+      },
+      "full-qa": {
+        "delta": 0.008169133976696497,
+        "CI95": [
+          -0.009107048635322256,
+          0.02661415895445493
+        ],
+        "changed": 68,
+        "fixed": 33,
+        "lost": 25
+      },
+      "full-rerank": {
+        "delta": 0.0052419875408182826,
+        "CI95": [
+          -0.01026651924453386,
+          0.021363679699114773
+        ],
+        "changed": 49,
+        "fixed": 24,
+        "lost": 21
+      },
+      "full-combined": {
+        "delta": 0.013427883045944444,
+        "CI95": [
+          -0.005313018073872793,
+          0.03307089671643585
+        ],
+        "changed": 69,
+        "fixed": 36,
+        "lost": 26
+      },
+      "full-normalized": {
+        "delta": 0.0024558062823444304,
+        "CI95": [
+          -0.00012539244555569983,
+          0.005888795050024769
+        ],
+        "changed": 7,
+        "fixed": 4,
+        "lost": 0
+      }
+    },
+    "uncertain_errors": {
+      "normalized": 32,
+      "gated": 28,
+      "full": 28
+    }
+  },
+  "val": {
+    "rows": 3621,
+    "uncertain": 83,
+    "gated_changes": 19,
+    "reasons": {
+      "range": 123,
+      "multiple": 663,
+      "delivery": 142,
+      "discount": 91,
+      "exchange": 163
+    },
+    "rule_changes": {
+      "fee": 1,
+      "upper_bound": 0,
+      "higher_offer": 2
+    },
+    "comparisons": {
+      "clean-qa": {
+        "delta": -0.004878957294414454,
+        "CI95": [
+          -0.029098080102347025,
+          0.019859213698490627
+        ],
+        "changed": 74,
+        "fixed": 36,
+        "lost": 30
+      },
+      "normalized-clean": {
+        "delta": -0.0017862147984883947,
+        "CI95": [
+          -0.026818801619415772,
+          0.0238626682366586
+        ],
+        "changed": 83,
+        "fixed": 35,
+        "lost": 41
+      },
+      "rules-normalized": {
+        "delta": 0.0006981102263892147,
+        "CI95": [
+          0.0,
+          0.0018115316629111523
+        ],
+        "changed": 2,
+        "fixed": 2,
+        "lost": 0
+      },
+      "vote-normalized": {
+        "delta": 0.006146063430436222,
+        "CI95": [
+          -0.0073453371246913314,
+          0.019987433737773827
+        ],
+        "changed": 36,
+        "fixed": 19,
+        "lost": 16
+      },
+      "gated-normalized": {
+        "delta": 0.005315934332648431,
+        "CI95": [
+          -0.0023576983490582984,
+          0.01389019643106512
+        ],
+        "changed": 19,
+        "fixed": 11,
+        "lost": 8
+      },
+      "gated-vote": {
+        "delta": -0.0008301290977877906,
+        "CI95": [
+          -0.011678155613858314,
+          0.009899881307275772
+        ],
+        "changed": 17,
+        "fixed": 8,
+        "lost": 8
+      },
+      "full-gated": {
+        "delta": 0.0010290157558053847,
+        "CI95": [
+          0.0,
+          0.002383005691885945
+        ],
+        "changed": 3,
+        "fixed": 3,
+        "lost": 0
+      },
+      "full-qa": {
+        "delta": -0.00032022200444903337,
+        "CI95": [
+          -0.02236205129291701,
+          0.02212271858565156
+        ],
+        "changed": 85,
+        "fixed": 42,
+        "lost": 36
+      },
+      "full-rerank": {
+        "delta": -0.0023957680428394745,
+        "CI95": [
+          -0.02378126491677217,
+          0.01763919224405821
+        ],
+        "changed": 63,
+        "fixed": 32,
+        "lost": 27
+      },
+      "full-combined": {
+        "delta": -0.008218384656326627,
+        "CI95": [
+          -0.03255665646297112,
+          0.015308335004399274
+        ],
+        "changed": 82,
+        "fixed": 37,
+        "lost": 39
+      },
+      "full-normalized": {
+        "delta": 0.006344950088453816,
+        "CI95": [
+          -0.0013334513716955153,
+          0.014743857783515451
+        ],
+        "changed": 20,
+        "fixed": 13,
+        "lost": 7
+      }
+    },
+    "uncertain_errors": {
+      "normalized": 37,
+      "gated": 34,
+      "full": 32
+    }
+  },
+  "test": {
+    "rows": 3349,
+    "uncertain": 82,
+    "gated_changes": 16,
+    "reasons": {
+      "range": 111,
+      "multiple": 653,
+      "delivery": 118,
+      "discount": 92,
+      "exchange": 164
+    },
+    "rule_changes": {
+      "fee": 1,
+      "upper_bound": 0,
+      "higher_offer": 1
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id":"xamelllion/avito-rerank-inference",
+  "title":"Avito Rerank Inference",
+  "code_file":"inference.py",
+  "language":"python",
+  "kernel_type":"script",
+  "is_private":true,
+  "enable_gpu":true,
+  "enable_internet":true,
+  "dataset_sources":["xamelllion/avito-frozen-rerank"],
+  "competition_sources":[],
+  "kernel_sources":[]
+}

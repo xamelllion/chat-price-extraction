@@ -1,0 +1,282 @@
+[
+  {
+    "meta": {
+      "device": "Tesla T4",
+      "torch": "2.14.1+cu130",
+      "threads": 2,
+      "load_s": 19.27790638700003,
+      "params": [
+        149015810,
+        34441602
+      ],
+      "weights_MiB": 699.9370431900024,
+      "loaded_RSS_MiB": 2205.9,
+      "gpu_model_MiB": 720.2099609375
+    },
+    "runs": [
+      {
+        "mode": "single",
+        "skip_none": false,
+        "rep": 1,
+        "n": 384,
+        "reranked": 384,
+        "candidates": 2185,
+        "elapsed_s": 20.99451582300037,
+        "cpu_s": 20.868314135,
+        "chats_per_s": 18.29049087092125,
+        "ms_per_chat": 54.67321828906346,
+        "stage_ms": [
+          28.038261796875148,
+          2.924157815106465,
+          23.71079867708185
+        ],
+        "p50_p95_p99_ms": [
+          49.09377699999595,
+          79.29604209998894,
+          120.41860592001521
+        ],
+        "peak_RSS_MiB": 2205.9,
+        "gpu_peak_MiB": 791.70556640625,
+        "gpu_reserved_MiB": 820.0,
+        "mismatch_saved": 0,
+        "mismatch_full": null
+      },
+      {
+        "mode": "single",
+        "skip_none": true,
+        "rep": 1,
+        "n": 384,
+        "reranked": 146,
+        "candidates": 844,
+        "elapsed_s": 15.156746994999537,
+        "cpu_s": 15.069091005999994,
+        "chats_per_s": 25.335251695280522,
+        "ms_per_chat": 39.47069529947796,
+        "stage_ms": [
+          28.978950007810738,
+          1.133302145834551,
+          9.358443145832673
+        ],
+        "p50_p95_p99_ms": [
+          32.1437954999908,
+          73.39673575001764,
+          93.63051614998432
+        ],
+        "peak_RSS_MiB": 2205.9,
+        "gpu_peak_MiB": 791.70556640625,
+        "gpu_reserved_MiB": 820.0,
+        "mismatch_saved": 0,
+        "mismatch_full": 0
+      },
+      {
+        "mode": "batch",
+        "skip_none": false,
+        "rep": 1,
+        "n": 3349,
+        "reranked": 3349,
+        "candidates": 19182,
+        "elapsed_s": 54.357953737,
+        "cpu_s": 54.139519109000005,
+        "chats_per_s": 61.61011903066589,
+        "ms_per_chat": 16.231099951328755,
+        "stage_ms": [
+          7.163074306061515,
+          2.633319018214393,
+          6.434706627052848
+        ],
+        "p50_p95_p99_ms": null,
+        "peak_RSS_MiB": 2205.9,
+        "gpu_peak_MiB": 820.05859375,
+        "gpu_reserved_MiB": 840.0,
+        "mismatch_saved": 0,
+        "mismatch_full": null
+      },
+      {
+        "mode": "batch",
+        "skip_none": false,
+        "rep": 2,
+        "n": 3349,
+        "reranked": 3349,
+        "candidates": 19182,
+        "elapsed_s": 56.483909154,
+        "cpu_s": 56.22437690300001,
+        "chats_per_s": 59.291222051737805,
+        "ms_per_chat": 16.865903002090178,
+        "stage_ms": [
+          7.278434732158853,
+          2.8302157933711554,
+          6.757252476560168
+        ],
+        "p50_p95_p99_ms": null,
+        "peak_RSS_MiB": 2205.9,
+        "gpu_peak_MiB": 820.05859375,
+        "gpu_reserved_MiB": 840.0,
+        "mismatch_saved": 0,
+        "mismatch_full": 0
+      },
+      {
+        "mode": "batch",
+        "skip_none": true,
+        "rep": 1,
+        "n": 3349,
+        "reranked": 1226,
+        "candidates": 6966,
+        "elapsed_s": 36.261400003000006,
+        "cpu_s": 36.075044222,
+        "chats_per_s": 92.35716215377586,
+        "ms_per_chat": 10.82753060704688,
+        "stage_ms": [
+          7.381163098835465,
+          1.1313763786204867,
+          2.3149911295909305
+        ],
+        "p50_p95_p99_ms": null,
+        "peak_RSS_MiB": 2205.9,
+        "gpu_peak_MiB": 820.05859375,
+        "gpu_reserved_MiB": 840.0,
+        "mismatch_saved": 0,
+        "mismatch_full": 0
+      },
+      {
+        "mode": "batch",
+        "skip_none": true,
+        "rep": 2,
+        "n": 3349,
+        "reranked": 1226,
+        "candidates": 6966,
+        "elapsed_s": 35.42440601399994,
+        "cpu_s": 35.22572607500001,
+        "chats_per_s": 94.53934100338775,
+        "ms_per_chat": 10.577607051060001,
+        "stage_ms": [
+          7.391007889220651,
+          0.8914951916990312,
+          2.2951039701403184
+        ],
+        "p50_p95_p99_ms": null,
+        "peak_RSS_MiB": 2205.9,
+        "gpu_peak_MiB": 820.05859375,
+        "gpu_reserved_MiB": 840.0,
+        "mismatch_saved": 0,
+        "mismatch_full": 0
+      }
+    ]
+  },
+  {
+    "meta": {
+      "device": "cpu",
+      "torch": "2.15.0+cpu",
+      "threads": 3,
+      "load_s": 13.9847431499511,
+      "params": [
+        149015810,
+        34441602
+      ],
+      "weights_MiB": 699.9370431900024,
+      "loaded_RSS_MiB": 1567.2,
+      "gpu_model_MiB": 0
+    },
+    "runs": [
+      {
+        "mode": "single",
+        "skip_none": false,
+        "rep": 1,
+        "n": 160,
+        "reranked": 160,
+        "candidates": 886,
+        "elapsed_s": 93.82093577214982,
+        "cpu_s": 280.193842585,
+        "chats_per_s": 1.7053762966996011,
+        "ms_per_chat": 586.3808485759364,
+        "stage_ms": [
+          385.914459558262,
+          3.5113774640194606,
+          196.9550115536549
+        ],
+        "p50_p95_p99_ms": [
+          366.21292895870283,
+          2336.2220450770064,
+          3812.5351047841814
+        ],
+        "peak_RSS_MiB": 1567.2,
+        "gpu_peak_MiB": 0,
+        "gpu_reserved_MiB": 0,
+        "mismatch_saved": 0,
+        "mismatch_full": null
+      },
+      {
+        "mode": "single",
+        "skip_none": true,
+        "rep": 1,
+        "n": 160,
+        "reranked": 66,
+        "candidates": 363,
+        "elapsed_s": 77.71776644675992,
+        "cpu_s": 231.79399354900005,
+        "chats_per_s": 2.0587313212302236,
+        "ms_per_chat": 485.7360402922495,
+        "stage_ms": [
+          404.4463739992352,
+          1.3787939184112474,
+          79.91087237460306
+        ],
+        "p50_p95_p99_ms": [
+          284.8068714956753,
+          1919.3397661554582,
+          3647.407080687115
+        ],
+        "peak_RSS_MiB": 1567.2,
+        "gpu_peak_MiB": 0,
+        "gpu_reserved_MiB": 0,
+        "mismatch_saved": 0,
+        "mismatch_full": 0
+      },
+      {
+        "mode": "batch",
+        "skip_none": false,
+        "rep": 1,
+        "n": 96,
+        "reranked": 96,
+        "candidates": 535,
+        "elapsed_s": 62.95473167207092,
+        "cpu_s": 185.55527137,
+        "chats_per_s": 1.5249052366716576,
+        "ms_per_chat": 655.7784549174054,
+        "stage_ms": [
+          376.1236327809456,
+          2.708528729272075,
+          276.94629340718774
+        ],
+        "p50_p95_p99_ms": null,
+        "peak_RSS_MiB": 1567.2,
+        "gpu_peak_MiB": 0,
+        "gpu_reserved_MiB": 0,
+        "mismatch_saved": 0,
+        "mismatch_full": null
+      },
+      {
+        "mode": "batch",
+        "skip_none": true,
+        "rep": 1,
+        "n": 96,
+        "reranked": 36,
+        "candidates": 204,
+        "elapsed_s": 38.978915425017476,
+        "cpu_s": 116.01264114399999,
+        "chats_per_s": 2.462869963241338,
+        "ms_per_chat": 406.0303690105987,
+        "stage_ms": [
+          322.6171490726604,
+          0.9242021878890228,
+          82.48901775004924
+        ],
+        "p50_p95_p99_ms": null,
+        "peak_RSS_MiB": 1567.2,
+        "gpu_peak_MiB": 0,
+        "gpu_reserved_MiB": 0,
+        "mismatch_saved": 0,
+        "mismatch_full": 0
+      }
+    ]
+  }
+]

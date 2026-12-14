@@ -1,0 +1,13 @@
+{
+  "id":"xamelllion/avito-q4-with-qa",
+  "title":"Avito Q4 with QA",
+  "code_file":"kaggle_run.py",
+  "language":"python",
+  "kernel_type":"script",
+  "is_private":true,
+  "enable_gpu":true,
+  "enable_internet":true,
+  "dataset_sources":["xamelllion/avito-q4-scored-prompts"],
+  "competition_sources":[],
+  "kernel_sources":[]
+}

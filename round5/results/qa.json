@@ -1,0 +1,146 @@
+{
+  "model": "qa",
+  "seconds": 2313.8399328980004,
+  "threshold": -2.984375,
+  "calibration": {
+    "Goods": {
+      "C": 221,
+      "P": 239,
+      "T": 231,
+      "F1": 0.9404255319148936
+    },
+    "Transport": {
+      "C": 331,
+      "P": 366,
+      "T": 356,
+      "F1": 0.9168975069252078
+    },
+    "Realty": {
+      "C": 152,
+      "P": 167,
+      "T": 161,
+      "F1": 0.926829268292683
+    },
+    "Services": {
+      "C": 56,
+      "P": 87,
+      "T": 67,
+      "F1": 0.7272727272727273
+    },
+    "macro": 0.877856258601378
+  },
+  "validation": {
+    "Goods": {
+      "C": 298,
+      "P": 333,
+      "T": 315,
+      "F1": 0.9197530864197531
+    },
+    "Transport": {
+      "C": 704,
+      "P": 769,
+      "T": 745,
+      "F1": 0.9299867899603699
+    },
+    "Realty": {
+      "C": 142,
+      "P": 167,
+      "T": 157,
+      "F1": 0.8765432098765432
+    },
+    "Services": {
+      "C": 39,
+      "P": 53,
+      "T": 47,
+      "F1": 0.78
+    },
+    "macro": 0.8765707715641665
+  },
+  "backbone": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "epochs": 1,
+  "train_chats": 17447,
+  "gpus": 2,
+  "gpu": "Tesla T4",
+  "peak_train_mib": 11079,
+  "steps": 1211,
+  "skipped": 0,
+  "seed": 42,
+  "torch": "2.11.0+cu130",
+  "reload": {
+    "checked": 100,
+    "exact": 100
+  },
+  "inputs": {
+    "train": {
+      "rows": 17487,
+      "used": 17447,
+      "clipped_before_filter": 693,
+      "tokens": 5431813,
+      "sha256": "69ce65bb5031d1d44b64054cee0a500fe4c5a0c05caaf04827cc863a1c47c6ac"
+    },
+    "cal": {
+      "rows": 2387,
+      "used": 2387,
+      "clipped_before_filter": 97,
+      "tokens": 742162,
+      "sha256": "b7d75b983644810f14ff86571117299ff1429c9bb064d09d02790c051ef530cd"
+    },
+    "val": {
+      "rows": 3621,
+      "used": 3621,
+      "clipped_before_filter": 124,
+      "tokens": 1083528,
+      "sha256": "cf55208c63a2dc8b226749fd3d7f9fb50a375e374c5fc0dc2dc0d6702c420bbe"
+    },
+    "test": {
+      "rows": 3349,
+      "used": 3349,
+      "clipped_before_filter": 112,
+      "tokens": 995806,
+      "sha256": "3f469fc22467595b89acaee2c0b6d79a22acd40b996f711bf0ae2b02ebe6ce66"
+    }
+  },
+  "adapter_sha256": "f2bf07b2e87c27bbd9f6ce6a5fe165a254d0c213924d3c7448da65ff24524930",
+  "inference_seconds_per_gpu": {
+    "cal": [
+      206.93883056100003,
+      209.08518741700027
+    ],
+    "val": [
+      300.79523104500004,
+      301.88675442299973
+    ],
+    "test": [
+      272.3599270300001,
+      282.237535751
+    ]
+  },
+  "direct_validation": {
+    "Goods": {
+      "C": 295,
+      "P": 316,
+      "T": 315,
+      "F1": 0.9350237717908082
+    },
+    "Transport": {
+      "C": 691,
+      "P": 746,
+      "T": 745,
+      "F1": 0.9268947015425889
+    },
+    "Realty": {
+      "C": 142,
+      "P": 157,
+      "T": 157,
+      "F1": 0.9044585987261147
+    },
+    "Services": {
+      "C": 34,
+      "P": 44,
+      "T": 47,
+      "F1": 0.7472527472527473
+    },
+    "macro": 0.8784074548280647
+  }
+}

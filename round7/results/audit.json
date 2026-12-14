@@ -1,0 +1,45 @@
+{
+  "train": {
+    "rows": 19876,
+    "unique_ids": 19866,
+    "unique_payloads": 19865,
+    "unique_normalized": 19862,
+    "no_buyer": 13,
+    "changed_dialogues": 11062,
+    "omitted_turns": 7384,
+    "escaped_unicode": 2576,
+    "changed_spaces": 7996,
+    "exact_overlap_with_prior_splits": 0,
+    "normalized_overlap_with_prior_splits": 0,
+    "missing_buyer_span": 21,
+    "conflicting_payloads": 3
+  },
+  "val": {
+    "rows": 3621,
+    "unique_ids": 3621,
+    "unique_payloads": 3621,
+    "unique_normalized": 3621,
+    "no_buyer": 4,
+    "changed_dialogues": 1964,
+    "omitted_turns": 1371,
+    "escaped_unicode": 430,
+    "changed_spaces": 1427,
+    "exact_overlap_with_prior_splits": 2,
+    "normalized_overlap_with_prior_splits": 4,
+    "missing_buyer_span": 7,
+    "conflicting_payloads": 0
+  },
+  "test": {
+    "rows": 3349,
+    "unique_ids": 3349,
+    "unique_payloads": 3349,
+    "unique_normalized": 3349,
+    "no_buyer": 4,
+    "changed_dialogues": 1779,
+    "omitted_turns": 1160,
+    "escaped_unicode": 415,
+    "changed_spaces": 1279,
+    "exact_overlap_with_prior_splits": 0,
+    "normalized_overlap_with_prior_splits": 3
+  }
+}

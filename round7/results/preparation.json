@@ -1,0 +1,54 @@
+{
+  "original_train": 17487,
+  "clean_train": 17454,
+  "excluded": {
+    "duplicate": 9,
+    "matches_holdout": 1,
+    "conflicting_targets": 4,
+    "missing_buyer_span": 19
+  },
+  "clean": {
+    "train": {
+      "rows": 17454,
+      "encoded": 17447,
+      "windows": 19218
+    },
+    "cal": {
+      "rows": 2387,
+      "encoded": 2387,
+      "windows": 2645
+    },
+    "val": {
+      "rows": 3621,
+      "encoded": 3621,
+      "windows": 3973
+    },
+    "test": {
+      "rows": 3349,
+      "encoded": 3349,
+      "windows": 3625
+    }
+  },
+  "normalized": {
+    "train": {
+      "rows": 17454,
+      "encoded": 17447,
+      "windows": 18790
+    },
+    "cal": {
+      "rows": 2387,
+      "encoded": 2387,
+      "windows": 2574
+    },
+    "val": {
+      "rows": 3621,
+      "encoded": 3621,
+      "windows": 3899
+    },
+    "test": {
+      "rows": 3349,
+      "encoded": 3349,
+      "windows": 3563
+    }
+  }
+}
