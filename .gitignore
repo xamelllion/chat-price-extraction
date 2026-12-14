@@ -1,5 +1,8 @@
 __pycache__
-
 round*/checkpoints/
-
 /round2/cache/
+research/
+
+/artifacts/
+/.venv/
+/outputs/
